@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS movie_profiles (user_id TEXT PRIMARY KEY, data_json TEXT NOT NULL, revision INTEGER NOT NULL DEFAULT 0, updated_at TEXT NOT NULL);

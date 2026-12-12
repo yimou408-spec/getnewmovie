@@ -1,0 +1,3652 @@
+[
+  {
+    "id": "rounders",
+    "title": "赌王之王",
+    "originalTitle": "Rounders",
+    "year": 1998,
+    "director": "John Dahl",
+    "runtime": 120,
+    "genres": [
+      "剧情",
+      "犯罪"
+    ],
+    "tags": [
+      "poker",
+      "mindgames",
+      "crime",
+      "drama"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "一个想离开牌桌的人，被友情重新拉回必须读懂对手的牌局。",
+    "tradeoff": "人物关系和牌桌对话占比高，动作场面不多。",
+    "sourceUrl": "https://catalog.afi.com/Film/61548-ROUNDERS",
+    "posterUrl": "https://www.miramax.com/assets/Rounders1.png",
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "mollys-game",
+    "title": "茉莉牌局",
+    "originalTitle": "Molly's Game",
+    "year": 2017,
+    "director": "Aaron Sorkin",
+    "runtime": 140,
+    "genres": [
+      "剧情",
+      "传记"
+    ],
+    "tags": [
+      "poker",
+      "mindgames",
+      "crime",
+      "drama"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "从一场私人牌局的组织者视角，看金钱、人情和控制权怎样纠缠。",
+    "tradeoff": "对白密集，更关注组织者的人生而非逐手牌技。",
+    "sourceUrl": "https://tv.apple.com/tw/movie/mollys-game/umc.cmc.3ome1up1xx119m8imhhmnuhn6?l=en",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "casino-royale",
+    "title": "007：大战皇家赌场",
+    "originalTitle": "Casino Royale",
+    "year": 2006,
+    "director": "Martin Campbell",
+    "runtime": 144,
+    "genres": [
+      "动作",
+      "惊悚"
+    ],
+    "tags": [
+      "poker",
+      "mindgames",
+      "thriller",
+      "adventure"
+    ],
+    "mood": [
+      "紧张",
+      "刺激"
+    ],
+    "hook": "一场高额扑克局与追踪任务交织，刚成为007的邦德还要学会信任。",
+    "tradeoff": "动作和感情线很多，牌局为戏剧服务。",
+    "sourceUrl": "https://www.007.com/the-films/casino-royale",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "oceans-eleven",
+    "title": "十一罗汉",
+    "originalTitle": "Ocean's Eleven",
+    "year": 2001,
+    "director": "Steven Soderbergh",
+    "runtime": 116,
+    "genres": [
+      "犯罪",
+      "喜剧"
+    ],
+    "tags": [
+      "heist",
+      "mindgames",
+      "crime",
+      "comedy"
+    ],
+    "mood": [
+      "轻松",
+      "爽快"
+    ],
+    "hook": "一群各有所长的人合力布置一场赌场盗窃，乐趣在配合与信息差。",
+    "tradeoff": "偏轻巧的盗窃故事，不追求严格现实主义。",
+    "sourceUrl": "https://tv.apple.com/us/movie/oceans-eleven/umc.cmc.4mt9j4jqou4mlup1pc9riyo63",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "the-sting",
+    "title": "骗中骗",
+    "originalTitle": "The Sting",
+    "year": 1973,
+    "director": "George Roy Hill",
+    "runtime": 129,
+    "genres": [
+      "喜剧",
+      "犯罪"
+    ],
+    "tags": [
+      "mindgames",
+      "heist",
+      "crime",
+      "comedy"
+    ],
+    "mood": [
+      "轻松",
+      "专注"
+    ],
+    "hook": "两个骗子搭起一整套局，让你不断重新理解眼前发生的事。",
+    "tradeoff": "年代感明显，需要给前半段布局一点耐心。",
+    "sourceUrl": "https://www.universalpicturesathome.com/movies/the-sting",
+    "posterUrl": "https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blte85d9d0bfa46b45b/694902619d14fb4f8347499d/TheSting_Digital_Poster_2000x3000.jpg?width=600",
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "moneyball",
+    "title": "点球成金",
+    "originalTitle": "Moneyball",
+    "year": 2011,
+    "director": "Bennett Miller",
+    "runtime": 133,
+    "genres": [
+      "剧情",
+      "运动"
+    ],
+    "tags": [
+      "sport",
+      "mindgames",
+      "drama"
+    ],
+    "mood": [
+      "专注",
+      "振奋"
+    ],
+    "hook": "预算有限的棒球队尝试换一套选人方法，也要面对整个组织的惯性。",
+    "tradeoff": "重点是决策与组织冲突，不是连续比赛集锦。",
+    "sourceUrl": "https://www.sonypictures.com/movies/moneyball",
+    "posterUrl": "https://www.sonypictures.com/sites/default/files/styles/max_860x460/public/title-key-art/moneyball_onesheet_1400x2100_pg13_v2.jpg?itok=usgn-yWw",
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "knives-out",
+    "title": "利刃出鞘",
+    "originalTitle": "Knives Out",
+    "year": 2019,
+    "director": "Rian Johnson",
+    "runtime": 130,
+    "genres": [
+      "悬疑",
+      "喜剧"
+    ],
+    "tags": [
+      "mystery",
+      "mindgames",
+      "crime",
+      "comedy"
+    ],
+    "mood": [
+      "专注",
+      "轻松"
+    ],
+    "hook": "富豪家族的一桩命案，把每个人的说辞与利益都摆上桌面。",
+    "tradeoff": "人物较多，开场需要跟清关系。",
+    "sourceUrl": "https://tv.apple.com/tw/movie/knives-out/umc.cmc.21f7rjslttoalzd6o9c6cg5ml?l=en",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "master-and-commander",
+    "title": "怒海争锋",
+    "originalTitle": "Master and Commander: The Far Side of the World",
+    "year": 2003,
+    "director": "Peter Weir",
+    "runtime": 138,
+    "genres": [
+      "冒险",
+      "战争"
+    ],
+    "tags": [
+      "history",
+      "war",
+      "adventure",
+      "nature",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "紧张"
+    ],
+    "hook": "风帆战舰追逐强敌，指挥、航海与船员的日常同样重要。",
+    "tradeoff": "不少篇幅留给海上生活，战斗并非从头到尾。",
+    "sourceUrl": "https://www.20thcenturystudios.com/movies/master-and-commander-the-far-side-of-the-world",
+    "posterUrl": "https://lumiere-a.akamaihd.net/v1/images/mstrcmndr_tfsotw_584x800_760eb572.jpeg?region=0,0,584,800",
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "arrival",
+    "title": "降临",
+    "originalTitle": "Arrival",
+    "year": 2016,
+    "director": "Denis Villeneuve",
+    "runtime": 116,
+    "genres": [
+      "科幻",
+      "剧情"
+    ],
+    "tags": [
+      "scifi",
+      "mystery",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "语言学家试着与来访者沟通，理解一种语言也改变了理解世界的方式。",
+    "tradeoff": "节奏克制，重在情绪与观念而非太空大战。",
+    "sourceUrl": "https://www.paramountpictures.com/movies/arrival",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "walter-mitty",
+    "title": "白日梦想家",
+    "originalTitle": "The Secret Life of Walter Mitty",
+    "year": 2013,
+    "director": "Ben Stiller",
+    "runtime": 112,
+    "genres": [
+      "冒险",
+      "喜剧"
+    ],
+    "tags": [
+      "adventure",
+      "nature",
+      "comedy",
+      "drama"
+    ],
+    "mood": [
+      "放松",
+      "温暖"
+    ],
+    "hook": "长期躲在想象中的普通人，为寻找一张底片真正走向远方。",
+    "tradeoff": "成长寓言色彩浓，现实困难被处理得较轻。",
+    "sourceUrl": "https://www.20thcenturystudios.com/movies/the-secret-life-of-walter-mitty",
+    "posterUrl": "https://lumiere-a.akamaihd.net/v1/images/image_b49633a4.jpeg?region=0,0,1400,2100",
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "grand-budapest",
+    "title": "布达佩斯大饭店",
+    "originalTitle": "The Grand Budapest Hotel",
+    "year": 2014,
+    "director": "Wes Anderson",
+    "runtime": 99,
+    "genres": [
+      "喜剧",
+      "剧情"
+    ],
+    "tags": [
+      "comedy",
+      "adventure",
+      "history",
+      "drama"
+    ],
+    "mood": [
+      "轻松",
+      "沉浸"
+    ],
+    "hook": "礼宾员与门童卷入遗产风波，在精巧的旅馆世界里一路奔忙。",
+    "tradeoff": "画面和叙述都很风格化，需要接受它的童话感。",
+    "sourceUrl": "https://www.20thcenturystudios.com/movies/the-grand-budapest-hotel",
+    "posterUrl": "https://lumiere-a.akamaihd.net/v1/images/image_56895c67.jpeg?region=0,0,1400,2010",
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "verified",
+    "runtimeStatus": "verified"
+  },
+  {
+    "id": "the-prestige",
+    "title": "致命魔术",
+    "originalTitle": "The Prestige",
+    "year": 2006,
+    "director": "Christopher Nolan",
+    "runtime": 130,
+    "genres": [
+      "悬疑",
+      "剧情"
+    ],
+    "tags": [
+      "mystery",
+      "mindgames",
+      "drama",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "两位魔术师的竞争不断升级，台前奇观背后是执念与代价。",
+    "tradeoff": "线索交错，适合完整专注地看。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Prestige%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "inception",
+    "title": "盗梦空间",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "runtime": 148,
+    "genres": [
+      "科幻",
+      "动作"
+    ],
+    "tags": [
+      "scifi",
+      "mindgames",
+      "heist",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "刺激"
+    ],
+    "hook": "一支团队潜入层层梦境，行动计划与人物内心彼此干扰。",
+    "tradeoff": "规则说明较多，中途分心容易丢失层次。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Inception%202010&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "memento",
+    "title": "记忆碎片",
+    "originalTitle": "Memento",
+    "year": 2000,
+    "director": "Christopher Nolan",
+    "runtime": 113,
+    "genres": [
+      "悬疑",
+      "惊悚"
+    ],
+    "tags": [
+      "mystery",
+      "mindgames",
+      "crime",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "无法保留短期记忆的人，只能依赖笔记和纹身追查真相。",
+    "tradeoff": "非线性叙事刻意制造不确定感。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Memento%202000&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-game",
+    "title": "心理游戏",
+    "originalTitle": "The Game",
+    "year": 1997,
+    "director": "David Fincher",
+    "runtime": 129,
+    "genres": [
+      "悬疑",
+      "惊悚"
+    ],
+    "tags": [
+      "mystery",
+      "mindgames",
+      "thriller"
+    ],
+    "mood": [
+      "紧张",
+      "专注"
+    ],
+    "hook": "一份奇怪的生日礼物，让富商逐渐分不清生活与设计好的游戏。",
+    "tradeoff": "需要接受部分情节的戏剧性巧合。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Game%201997&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "inside-man",
+    "title": "局内人",
+    "originalTitle": "Inside Man",
+    "year": 2006,
+    "director": "Spike Lee",
+    "runtime": 129,
+    "genres": [
+      "犯罪",
+      "悬疑"
+    ],
+    "tags": [
+      "heist",
+      "mindgames",
+      "crime",
+      "mystery"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "看似普通的银行劫案里，谈判双方都没有把真实目标说出来。",
+    "tradeoff": "主要靠对话、调查和布局推进。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Inside%20Man%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "catch-me-if-you-can",
+    "title": "猫鼠游戏",
+    "originalTitle": "Catch Me If You Can",
+    "year": 2002,
+    "director": "Steven Spielberg",
+    "runtime": 141,
+    "genres": [
+      "剧情",
+      "犯罪"
+    ],
+    "tags": [
+      "mindgames",
+      "crime",
+      "drama"
+    ],
+    "mood": [
+      "轻松",
+      "专注"
+    ],
+    "hook": "年轻骗子不断更换身份，追捕他的探员逐渐成为最了解他的人。",
+    "tradeoff": "追逐之外有不少家庭与孤独的情绪。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Catch%20Me%20If%20You%20Can%202002&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "twelve-angry-men",
+    "title": "十二怒汉",
+    "originalTitle": "12 Angry Men",
+    "year": 1957,
+    "director": "Sidney Lumet",
+    "runtime": 96,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "mindgames",
+      "mystery",
+      "drama"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "十二名陪审员在一间房里争论，证据、偏见与说服不断改变判断。",
+    "tradeoff": "几乎全片是室内对话，黑白摄影。",
+    "sourceUrl": "https://www.imdb.com/find/?q=12%20Angry%20Men%201957&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "usual-suspects",
+    "title": "非常嫌疑犯",
+    "originalTitle": "The Usual Suspects",
+    "year": 1995,
+    "director": "Bryan Singer",
+    "runtime": 106,
+    "genres": [
+      "犯罪",
+      "悬疑"
+    ],
+    "tags": [
+      "mystery",
+      "mindgames",
+      "crime",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "警方试着拼出一场犯罪的经过，叙述者却可能决定了你看到什么。",
+    "tradeoff": "人物与时间线需要留意。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Usual%20Suspects%201995&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "la-confidential",
+    "title": "洛城机密",
+    "originalTitle": "L.A. Confidential",
+    "year": 1997,
+    "director": "Curtis Hanson",
+    "runtime": 138,
+    "genres": [
+      "犯罪",
+      "悬疑"
+    ],
+    "tags": [
+      "crime",
+      "mystery",
+      "politics",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "沉浸"
+    ],
+    "hook": "风格迥异的警察追查同一串案件，城市的光鲜与腐败一起浮现。",
+    "tradeoff": "信息量较大，暴力内容较明显。",
+    "sourceUrl": "https://www.imdb.com/find/?q=L.A.%20Confidential%201997&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "infernal-affairs",
+    "title": "无间道",
+    "originalTitle": "Infernal Affairs",
+    "year": 2002,
+    "director": "刘伟强 / 麦兆辉",
+    "runtime": 101,
+    "genres": [
+      "犯罪",
+      "惊悚"
+    ],
+    "tags": [
+      "crime",
+      "mindgames",
+      "mystery",
+      "thriller"
+    ],
+    "mood": [
+      "紧张",
+      "专注"
+    ],
+    "hook": "警察与黑帮各有卧底，双方都在寻找藏在自己阵营里的人。",
+    "tradeoff": "气氛紧绷，主要张力来自身份和试探。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Infernal%20Affairs%202002&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "drug-war",
+    "title": "毒战",
+    "originalTitle": "Drug War",
+    "year": 2012,
+    "director": "杜琪峰",
+    "runtime": 107,
+    "genres": [
+      "犯罪",
+      "动作"
+    ],
+    "tags": [
+      "crime",
+      "mindgames",
+      "thriller"
+    ],
+    "mood": [
+      "紧张",
+      "专注"
+    ],
+    "hook": "警方与被捕毒贩合作，一次次接头都像需要现场应变的测试。",
+    "tradeoff": "暴力较直接，人物情绪处理偏冷。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Drug%20War%202012&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "election",
+    "title": "黑社会",
+    "originalTitle": "Election",
+    "year": 2005,
+    "director": "杜琪峰",
+    "runtime": 101,
+    "genres": [
+      "犯罪",
+      "剧情"
+    ],
+    "tags": [
+      "crime",
+      "politics",
+      "mindgames",
+      "drama"
+    ],
+    "mood": [
+      "紧张",
+      "思考"
+    ],
+    "hook": "社团选举牵动各方利益，表面规矩之下每个人都在计算。",
+    "tradeoff": "冷峻压抑，含暴力与权力斗争。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Election%202005&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "election-two",
+    "title": "黑社会2：以和为贵",
+    "originalTitle": "Election 2",
+    "year": 2006,
+    "director": "杜琪峰",
+    "runtime": 92,
+    "genres": [
+      "犯罪",
+      "剧情"
+    ],
+    "tags": [
+      "crime",
+      "politics",
+      "mindgames",
+      "drama"
+    ],
+    "mood": [
+      "紧张",
+      "思考"
+    ],
+    "hook": "想把生意做大的人，也必须面对社团权力带来的束缚。",
+    "tradeoff": "先看前作更容易理解人物关系，暴力更强。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Election%202%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "exiled",
+    "title": "放逐",
+    "originalTitle": "Exiled",
+    "year": 2006,
+    "director": "杜琪峰",
+    "runtime": 110,
+    "genres": [
+      "犯罪",
+      "动作"
+    ],
+    "tags": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "mood": [
+      "沉浸",
+      "紧张"
+    ],
+    "hook": "几名旧友接到互相冲突的任务，枪火与友情都很难收场。",
+    "tradeoff": "重气氛与形式，人物背景解释较少。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Exiled%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "life-without-principle",
+    "title": "夺命金",
+    "originalTitle": "Life Without Principle",
+    "year": 2011,
+    "director": "杜琪峰",
+    "runtime": 107,
+    "genres": [
+      "犯罪",
+      "剧情"
+    ],
+    "tags": [
+      "crime",
+      "drama",
+      "mindgames"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "几段被金钱牵动的日常，在城市的一次意外中汇合。",
+    "tradeoff": "采用多线叙事，开头不会立刻给出核心冲突。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Life%20Without%20Principle%202011&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "let-bullets-fly",
+    "title": "让子弹飞",
+    "originalTitle": "Let the Bullets Fly",
+    "year": 2010,
+    "director": "姜文",
+    "runtime": 132,
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "tags": [
+      "comedy",
+      "crime",
+      "mindgames",
+      "politics"
+    ],
+    "mood": [
+      "爽快",
+      "专注"
+    ],
+    "hook": "冒名赴任的县长碰上地方豪强，较量从钱和枪延伸到人心。",
+    "tradeoff": "台词密集，寓言与夸张感很强。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Let%20the%20Bullets%20Fly%202010&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "crazy-stone",
+    "title": "疯狂的石头",
+    "originalTitle": "Crazy Stone",
+    "year": 2006,
+    "director": "宁浩",
+    "runtime": 106,
+    "genres": [
+      "喜剧",
+      "犯罪"
+    ],
+    "tags": [
+      "comedy",
+      "heist",
+      "crime"
+    ],
+    "mood": [
+      "轻松",
+      "爽快"
+    ],
+    "hook": "一块翡翠把保安、笨贼与专业窃贼卷入错位连连的较量。",
+    "tradeoff": "方言和快速交叉剪辑是主要趣味来源。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Crazy%20Stone%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "dying-to-survive",
+    "title": "我不是药神",
+    "originalTitle": "Dying to Survive",
+    "year": 2018,
+    "director": "文牧野",
+    "runtime": 117,
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "tags": [
+      "drama",
+      "comedy"
+    ],
+    "mood": [
+      "思考",
+      "感动"
+    ],
+    "hook": "一个小商人的生意，逐渐变成他无法轻易抽身的人情责任。",
+    "tradeoff": "后半段情绪较重，涉及疾病与死亡。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Dying%20to%20Survive%202018&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-lives-of-others",
+    "title": "窃听风暴",
+    "originalTitle": "The Lives of Others",
+    "year": 2006,
+    "director": "Florian Henckel von Donnersmarck",
+    "runtime": 137,
+    "genres": [
+      "剧情",
+      "惊悚"
+    ],
+    "tags": [
+      "politics",
+      "history",
+      "drama",
+      "thriller"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "监听者进入他人的生活越深，越难保持原来的距离。",
+    "tradeoff": "节奏沉静，压迫感持续较久。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Lives%20of%20Others%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "spotlight",
+    "title": "聚焦",
+    "originalTitle": "Spotlight",
+    "year": 2015,
+    "director": "Tom McCarthy",
+    "runtime": 129,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "mystery",
+      "drama",
+      "politics"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "调查记者不断核实线索，逐渐触及一个长期被机构遮蔽的系统问题。",
+    "tradeoff": "以访谈和查证为主，题材沉重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Spotlight%202015&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "all-presidents-men",
+    "title": "总统班底",
+    "originalTitle": "All the President's Men",
+    "year": 1976,
+    "director": "Alan J. Pakula",
+    "runtime": 138,
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "tags": [
+      "politics",
+      "history",
+      "mystery",
+      "drama"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "两名记者从不起眼的案件追起，让细节一步步连成更大的政治图景。",
+    "tradeoff": "人名与机构很多，偏调查过程。",
+    "sourceUrl": "https://www.imdb.com/find/?q=All%20the%20President%27s%20Men%201976&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "bridge-spies",
+    "title": "间谍之桥",
+    "originalTitle": "Bridge of Spies",
+    "year": 2015,
+    "director": "Steven Spielberg",
+    "runtime": 142,
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "tags": [
+      "history",
+      "politics",
+      "mindgames",
+      "drama"
+    ],
+    "mood": [
+      "专注",
+      "沉浸"
+    ],
+    "hook": "一名律师在冷战对立中处理交换谈判，原则和实用判断不断碰撞。",
+    "tradeoff": "谈判与程序戏居多，动作场面有限。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Bridge%20of%20Spies%202015&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "dark-waters",
+    "title": "黑水",
+    "originalTitle": "Dark Waters",
+    "year": 2019,
+    "director": "Todd Haynes",
+    "runtime": 126,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "mystery",
+      "drama",
+      "politics"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "律师追查一宗污染案，逐渐发现答案藏在漫长的文件与时间里。",
+    "tradeoff": "压抑且进展缓慢，重在现实阻力。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Dark%20Waters%202019&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "social-network",
+    "title": "社交网络",
+    "originalTitle": "The Social Network",
+    "year": 2010,
+    "director": "David Fincher",
+    "runtime": 120,
+    "genres": [
+      "剧情",
+      "传记"
+    ],
+    "tags": [
+      "drama",
+      "mindgames"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "一家网站的成长与几段关系的破裂，被放在同一张谈判桌上重述。",
+    "tradeoff": "对白快，叙事在诉讼与往事之间切换。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Social%20Network%202010&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "big-short",
+    "title": "大空头",
+    "originalTitle": "The Big Short",
+    "year": 2015,
+    "director": "Adam McKay",
+    "runtime": 130,
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "tags": [
+      "drama",
+      "mindgames",
+      "comedy"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "几组人开始怀疑繁荣背后的假设，而看对与撑到最后并不是同一回事。",
+    "tradeoff": "金融名词和解释性桥段较多。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Big%20Short%202015&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "margin-call",
+    "title": "商海通牒",
+    "originalTitle": "Margin Call",
+    "year": 2011,
+    "director": "J. C. Chandor",
+    "runtime": 107,
+    "genres": [
+      "剧情",
+      "惊悚"
+    ],
+    "tags": [
+      "drama",
+      "mindgames",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "一家金融公司在一夜之间决定，怎样处理无法再忽视的风险。",
+    "tradeoff": "几乎靠会议和对话推动，情绪冷峻。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Margin%20Call%202011&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-founder",
+    "title": "大创业家",
+    "originalTitle": "The Founder",
+    "year": 2016,
+    "director": "John Lee Hancock",
+    "runtime": 115,
+    "genres": [
+      "剧情",
+      "传记"
+    ],
+    "tags": [
+      "drama",
+      "mindgames"
+    ],
+    "mood": [
+      "专注",
+      "思考"
+    ],
+    "hook": "一个推销员发现快餐体系的潜力，合作关系随扩张不断改变。",
+    "tradeoff": "看点在商业与人物取舍，未必令人舒适。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Founder%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "ford-v-ferrari",
+    "title": "极速车王",
+    "originalTitle": "Ford v Ferrari",
+    "year": 2019,
+    "director": "James Mangold",
+    "runtime": 152,
+    "genres": [
+      "剧情",
+      "运动"
+    ],
+    "tags": [
+      "sport",
+      "drama",
+      "history"
+    ],
+    "mood": [
+      "刺激",
+      "振奋"
+    ],
+    "hook": "赛车手与工程师协作，把一辆车推到组织与技术允许的极限。",
+    "tradeoff": "片长较长，涉及企业内部阻力。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Ford%20v%20Ferrari%202019&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "rush",
+    "title": "极速风流",
+    "originalTitle": "Rush",
+    "year": 2013,
+    "director": "Ron Howard",
+    "runtime": 123,
+    "genres": [
+      "剧情",
+      "运动"
+    ],
+    "tags": [
+      "sport",
+      "drama"
+    ],
+    "mood": [
+      "刺激",
+      "专注"
+    ],
+    "hook": "两位风格相反的车手相互竞争，也迫使对方面对自己的风险选择。",
+    "tradeoff": "含事故和医疗场景。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Rush%202013&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "apollo-thirteen",
+    "title": "阿波罗13号",
+    "originalTitle": "Apollo 13",
+    "year": 1995,
+    "director": "Ron Howard",
+    "runtime": 140,
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "tags": [
+      "scifi",
+      "history",
+      "adventure",
+      "drama"
+    ],
+    "mood": [
+      "紧张",
+      "振奋"
+    ],
+    "hook": "太空任务出了问题，地面与飞船必须在有限资源中不断重新计算。",
+    "tradeoff": "重团队排障，技术细节较多。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Apollo%2013%201995&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-martian",
+    "title": "火星救援",
+    "originalTitle": "The Martian",
+    "year": 2015,
+    "director": "Ridley Scott",
+    "runtime": 144,
+    "genres": [
+      "科幻",
+      "冒险"
+    ],
+    "tags": [
+      "scifi",
+      "adventure",
+      "comedy"
+    ],
+    "mood": [
+      "振奋",
+      "专注"
+    ],
+    "hook": "被留在火星上的宇航员，把一个巨大困境拆成每天能解决的小问题。",
+    "tradeoff": "解决问题的过程较多，硬科幻设定有戏剧处理。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Martian%202015&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "interstellar",
+    "title": "星际穿越",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "runtime": 169,
+    "genres": [
+      "科幻",
+      "剧情"
+    ],
+    "tags": [
+      "scifi",
+      "adventure",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "感动"
+    ],
+    "hook": "寻找人类新家园的远行，也在不断改变家人之间的时间距离。",
+    "tradeoff": "近三小时，科学设定和亲情情绪都占很大篇幅。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Interstellar%202014&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "gattaca",
+    "title": "千钧一发",
+    "originalTitle": "Gattaca",
+    "year": 1997,
+    "director": "Andrew Niccol",
+    "runtime": 106,
+    "genres": [
+      "科幻",
+      "剧情"
+    ],
+    "tags": [
+      "scifi",
+      "drama",
+      "mystery"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "在基因决定机会的社会，一个人试着为自己争取原本不被允许的生活。",
+    "tradeoff": "节奏安静，动作很少。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Gattaca%201997&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "contact",
+    "title": "超时空接触",
+    "originalTitle": "Contact",
+    "year": 1997,
+    "director": "Robert Zemeckis",
+    "runtime": 150,
+    "genres": [
+      "科幻",
+      "剧情"
+    ],
+    "tags": [
+      "scifi",
+      "mystery",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "来自宇宙的讯号，让科学证据、公共权力和个人信念碰到一起。",
+    "tradeoff": "片长较长，讨论与等待多于奇观。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Contact%201997&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "moon",
+    "title": "月球",
+    "originalTitle": "Moon",
+    "year": 2009,
+    "director": "Duncan Jones",
+    "runtime": 97,
+    "genres": [
+      "科幻",
+      "悬疑"
+    ],
+    "tags": [
+      "scifi",
+      "mystery",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "孤独的月球工作人员临近返航，却遇见无法轻易解释的异常。",
+    "tradeoff": "空间与人物都很克制，气氛偏孤寂。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Moon%202009&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "ex-machina",
+    "title": "机械姬",
+    "originalTitle": "Ex Machina",
+    "year": 2014,
+    "director": "Alex Garland",
+    "runtime": 108,
+    "genres": [
+      "科幻",
+      "惊悚"
+    ],
+    "tags": [
+      "scifi",
+      "mindgames",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "一场人工智能测试中，究竟谁在观察谁越来越难确定。",
+    "tradeoff": "对白与心理拉扯为主，包含成人内容。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Ex%20Machina%202014&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "coherence",
+    "title": "彗星来的那一夜",
+    "originalTitle": "Coherence",
+    "year": 2013,
+    "director": "James Ward Byrkit",
+    "runtime": 89,
+    "genres": [
+      "科幻",
+      "悬疑"
+    ],
+    "tags": [
+      "scifi",
+      "mystery",
+      "mindgames"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "一场朋友聚餐被奇异现象扰乱，熟悉的人和地方逐渐不再可靠。",
+    "tradeoff": "低成本室内片，手持摄影较明显。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Coherence%202013&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "source-code",
+    "title": "源代码",
+    "originalTitle": "Source Code",
+    "year": 2011,
+    "director": "Duncan Jones",
+    "runtime": 93,
+    "genres": [
+      "科幻",
+      "惊悚"
+    ],
+    "tags": [
+      "scifi",
+      "mystery",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "刺激"
+    ],
+    "hook": "反复回到一段短暂经历的人，必须在有限时间里辨认关键线索。",
+    "tradeoff": "先接受核心设定更容易进入故事。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Source%20Code%202011&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "edge-of-tomorrow",
+    "title": "明日边缘",
+    "originalTitle": "Edge of Tomorrow",
+    "year": 2014,
+    "director": "Doug Liman",
+    "runtime": 113,
+    "genres": [
+      "科幻",
+      "动作"
+    ],
+    "tags": [
+      "scifi",
+      "war",
+      "adventure"
+    ],
+    "mood": [
+      "刺激",
+      "爽快"
+    ],
+    "hook": "一个并不擅长战斗的人，在反复经历同一天中摸索生路。",
+    "tradeoff": "战争动作多，人物背景较简练。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Edge%20of%20Tomorrow%202014&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "blade-runner-2049",
+    "title": "银翼杀手2049",
+    "originalTitle": "Blade Runner 2049",
+    "year": 2017,
+    "director": "Denis Villeneuve",
+    "runtime": 164,
+    "genres": [
+      "科幻",
+      "剧情"
+    ],
+    "tags": [
+      "scifi",
+      "mystery",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "未来城市的一次调查，逐渐触及记忆、身份与存在感。",
+    "tradeoff": "节奏慢且片长长，先了解前作世界更顺畅。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Blade%20Runner%202049%202017&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "dune",
+    "title": "沙丘",
+    "originalTitle": "Dune",
+    "year": 2021,
+    "director": "Denis Villeneuve",
+    "runtime": 155,
+    "genres": [
+      "科幻",
+      "冒险"
+    ],
+    "tags": [
+      "scifi",
+      "politics",
+      "adventure"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "一个家族接手沙漠星球，也被卷入资源、宗教与帝国权力的布局。",
+    "tradeoff": "是长篇故事的上半段，铺陈较多。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Dune%202021&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "dune-two",
+    "title": "沙丘2",
+    "originalTitle": "Dune: Part Two",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "runtime": 166,
+    "genres": [
+      "科幻",
+      "冒险"
+    ],
+    "tags": [
+      "scifi",
+      "politics",
+      "war",
+      "adventure"
+    ],
+    "mood": [
+      "沉浸",
+      "刺激"
+    ],
+    "hook": "沙漠中的联盟继续形成，个人选择与被塑造的预言开始互相推动。",
+    "tradeoff": "应先看第一部，政治与宗教线并重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Dune%3A%20Part%20Two%202024&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "fury-road",
+    "title": "疯狂的麦克斯：狂暴之路",
+    "originalTitle": "Mad Max: Fury Road",
+    "year": 2015,
+    "director": "George Miller",
+    "runtime": 120,
+    "genres": [
+      "动作",
+      "冒险"
+    ],
+    "tags": [
+      "adventure",
+      "thriller"
+    ],
+    "mood": [
+      "刺激",
+      "爽快"
+    ],
+    "hook": "一群人驾车穿越荒漠，逃离的每一步都被拍成不断升级的追逐。",
+    "tradeoff": "长时间高强度动作，暴力与噪声较多。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Mad%20Max%3A%20Fury%20Road%202015&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "fellowship-ring",
+    "title": "指环王1：护戒使者",
+    "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "director": "Peter Jackson",
+    "runtime": 178,
+    "genres": [
+      "奇幻",
+      "冒险"
+    ],
+    "tags": [
+      "fantasy",
+      "adventure",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "振奋"
+    ],
+    "hook": "一支背景各异的小队离开家园，带着危险之物走进更辽阔的世界。",
+    "tradeoff": "片长长，人物与地名多；加长版更长。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Lord%20of%20the%20Rings%3A%20The%20Fellowship%20of%20the%20Ring%202001&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "princess-bride",
+    "title": "公主新娘",
+    "originalTitle": "The Princess Bride",
+    "year": 1987,
+    "director": "Rob Reiner",
+    "runtime": 98,
+    "genres": [
+      "奇幻",
+      "喜剧"
+    ],
+    "tags": [
+      "fantasy",
+      "comedy",
+      "romance",
+      "adventure"
+    ],
+    "mood": [
+      "轻松",
+      "温暖"
+    ],
+    "hook": "一个带着自嘲的童话，把剑斗、真爱与冒险讲得轻巧热闹。",
+    "tradeoff": "童话和戏仿感很强，不是严肃史诗。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Princess%20Bride%201987&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "pirates-caribbean",
+    "title": "加勒比海盗：黑珍珠号的诅咒",
+    "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "director": "Gore Verbinski",
+    "runtime": 143,
+    "genres": [
+      "奇幻",
+      "冒险"
+    ],
+    "tags": [
+      "fantasy",
+      "adventure",
+      "comedy"
+    ],
+    "mood": [
+      "轻松",
+      "刺激"
+    ],
+    "hook": "性格各异的人为一艘海盗船与一场诅咒结成并不稳定的同盟。",
+    "tradeoff": "怪物与海战元素较多，片长不短。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Pirates%20of%20the%20Caribbean%3A%20The%20Curse%20of%20the%20Black%20Pearl%202003&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "back-to-future",
+    "title": "回到未来",
+    "originalTitle": "Back to the Future",
+    "year": 1985,
+    "director": "Robert Zemeckis",
+    "runtime": 116,
+    "genres": [
+      "科幻",
+      "喜剧"
+    ],
+    "tags": [
+      "scifi",
+      "comedy",
+      "adventure",
+      "family"
+    ],
+    "mood": [
+      "轻松",
+      "爽快"
+    ],
+    "hook": "少年误入父母的青春时代，必须处理自己意外改动的因果。",
+    "tradeoff": "有明显八十年代喜剧风格。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Back%20to%20the%20Future%201985&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "groundhog-day",
+    "title": "土拨鼠之日",
+    "originalTitle": "Groundhog Day",
+    "year": 1993,
+    "director": "Harold Ramis",
+    "runtime": 101,
+    "genres": [
+      "喜剧",
+      "奇幻"
+    ],
+    "tags": [
+      "comedy",
+      "fantasy",
+      "romance"
+    ],
+    "mood": [
+      "轻松",
+      "温暖"
+    ],
+    "hook": "讨人嫌的天气播报员困在同一天，最难改变的渐渐变成他自己。",
+    "tradeoff": "前段刻意重复，情绪转向需要一点时间。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Groundhog%20Day%201993&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "truman-show",
+    "title": "楚门的世界",
+    "originalTitle": "The Truman Show",
+    "year": 1998,
+    "director": "Peter Weir",
+    "runtime": 103,
+    "genres": [
+      "剧情",
+      "科幻"
+    ],
+    "tags": [
+      "drama",
+      "scifi",
+      "mystery"
+    ],
+    "mood": [
+      "思考",
+      "感动"
+    ],
+    "hook": "生活总显得太顺理成章的男人，开始认真追问周围的不对劲。",
+    "tradeoff": "喜剧外表下有持续的控制感与孤独。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Truman%20Show%201998&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "little-miss-sunshine",
+    "title": "阳光小美女",
+    "originalTitle": "Little Miss Sunshine",
+    "year": 2006,
+    "director": "Jonathan Dayton / Valerie Faris",
+    "runtime": 101,
+    "genres": [
+      "喜剧",
+      "剧情"
+    ],
+    "tags": [
+      "comedy",
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "轻松",
+      "温暖"
+    ],
+    "hook": "一家各有挫折的人挤进小巴，共同奔赴一场并不体面的比赛。",
+    "tradeoff": "黑色幽默较多，涉及死亡与家庭冲突。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Little%20Miss%20Sunshine%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "hunt-wilderpeople",
+    "title": "追捕野蛮人",
+    "originalTitle": "Hunt for the Wilderpeople",
+    "year": 2016,
+    "director": "Taika Waititi",
+    "runtime": 101,
+    "genres": [
+      "冒险",
+      "喜剧"
+    ],
+    "tags": [
+      "nature",
+      "adventure",
+      "comedy",
+      "drama"
+    ],
+    "mood": [
+      "轻松",
+      "温暖"
+    ],
+    "hook": "不合群的男孩与寡言的大叔在荒野中结伴，越走越像一支奇怪的家庭。",
+    "tradeoff": "幽默偏荒诞，也有失落与危险。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Hunt%20for%20the%20Wilderpeople%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "peanut-butter-falcon",
+    "title": "花生酱猎鹰",
+    "originalTitle": "The Peanut Butter Falcon",
+    "year": 2019,
+    "director": "Tyler Nilson / Michael Schwartz",
+    "runtime": 97,
+    "genres": [
+      "冒险",
+      "剧情"
+    ],
+    "tags": [
+      "adventure",
+      "nature",
+      "drama",
+      "comedy"
+    ],
+    "mood": [
+      "温暖",
+      "放松"
+    ],
+    "hook": "两名各自想逃离旧生活的人，沿水路结伴寻找一个看似遥远的梦想。",
+    "tradeoff": "是一部温柔的小体量公路片。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Peanut%20Butter%20Falcon%202019&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "chef",
+    "title": "落魄大厨",
+    "originalTitle": "Chef",
+    "year": 2014,
+    "director": "Jon Favreau",
+    "runtime": 114,
+    "genres": [
+      "喜剧",
+      "剧情"
+    ],
+    "tags": [
+      "comedy",
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "轻松",
+      "温暖"
+    ],
+    "hook": "厨师放下大餐厅的包袱，用一辆餐车重新找回做饭与相处的乐趣。",
+    "tradeoff": "冲突处理偏温和，适合放松而非强剧情刺激。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Chef%202014&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "intouchables",
+    "title": "触不可及",
+    "originalTitle": "The Intouchables",
+    "year": 2011,
+    "director": "Olivier Nakache / Éric Toledano",
+    "runtime": 112,
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "tags": [
+      "comedy",
+      "drama"
+    ],
+    "mood": [
+      "温暖",
+      "轻松"
+    ],
+    "hook": "生活经历截然不同的雇主与护理者，慢慢学会认真看见对方。",
+    "tradeoff": "以关系和温情为主，疾病背景持续存在。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Intouchables%202011&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "green-book",
+    "title": "绿皮书",
+    "originalTitle": "Green Book",
+    "year": 2018,
+    "director": "Peter Farrelly",
+    "runtime": 130,
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "tags": [
+      "drama",
+      "comedy",
+      "music",
+      "history"
+    ],
+    "mood": [
+      "温暖",
+      "思考"
+    ],
+    "hook": "一次南方巡演，把两位习惯完全不同的人放进同一辆车。",
+    "tradeoff": "种族歧视与时代冲突是重要背景。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Green%20Book%202018&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "sing-street",
+    "title": "初恋这首情歌",
+    "originalTitle": "Sing Street",
+    "year": 2016,
+    "director": "John Carney",
+    "runtime": 106,
+    "genres": [
+      "剧情",
+      "音乐"
+    ],
+    "tags": [
+      "music",
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "mood": [
+      "温暖",
+      "振奋"
+    ],
+    "hook": "少年为了接近喜欢的人组起乐队，也逐渐认真寻找自己的声音。",
+    "tradeoff": "青春浪漫色彩较浓，家庭线略苦涩。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Sing%20Street%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "begin-again",
+    "title": "再次出发之纽约遇见你",
+    "originalTitle": "Begin Again",
+    "year": 2013,
+    "director": "John Carney",
+    "runtime": 104,
+    "genres": [
+      "剧情",
+      "音乐"
+    ],
+    "tags": [
+      "music",
+      "romance",
+      "drama"
+    ],
+    "mood": [
+      "放松",
+      "温暖"
+    ],
+    "hook": "失意的音乐人与制作人，用纽约街头重新录下生活中的声音。",
+    "tradeoff": "音乐占比高，情节起伏比较克制。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Begin%20Again%202013&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "whiplash",
+    "title": "爆裂鼓手",
+    "originalTitle": "Whiplash",
+    "year": 2014,
+    "director": "Damien Chazelle",
+    "runtime": 106,
+    "genres": [
+      "剧情",
+      "音乐"
+    ],
+    "tags": [
+      "music",
+      "drama",
+      "thriller"
+    ],
+    "mood": [
+      "紧张",
+      "振奋"
+    ],
+    "hook": "年轻鼓手与严苛导师的关系，把追求卓越推向令人不安的边界。",
+    "tradeoff": "包含强烈的羞辱和心理压迫。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Whiplash%202014&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "amadeus",
+    "title": "莫扎特传",
+    "originalTitle": "Amadeus",
+    "year": 1984,
+    "director": "Miloš Forman",
+    "runtime": 160,
+    "genres": [
+      "剧情",
+      "音乐"
+    ],
+    "tags": [
+      "music",
+      "history",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "从一位竞争者的目光看天才，敬佩与嫉妒很难真正分开。",
+    "tradeoff": "是戏剧化改编，版本片长差异较大。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Amadeus%201984&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "before-sunrise",
+    "title": "爱在黎明破晓前",
+    "originalTitle": "Before Sunrise",
+    "year": 1995,
+    "director": "Richard Linklater",
+    "runtime": 101,
+    "genres": [
+      "剧情",
+      "爱情"
+    ],
+    "tags": [
+      "romance",
+      "drama"
+    ],
+    "mood": [
+      "浪漫",
+      "放松"
+    ],
+    "hook": "两个旅人在维也纳散步聊天，暂时把陌生城市变成只属于彼此的时间。",
+    "tradeoff": "几乎完全依靠对话与微妙感受。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Before%20Sunrise%201995&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "before-sunset",
+    "title": "爱在日落黄昏时",
+    "originalTitle": "Before Sunset",
+    "year": 2004,
+    "director": "Richard Linklater",
+    "runtime": 80,
+    "genres": [
+      "剧情",
+      "爱情"
+    ],
+    "tags": [
+      "romance",
+      "drama"
+    ],
+    "mood": [
+      "浪漫",
+      "思考"
+    ],
+    "hook": "多年后的重逢发生在巴黎街头，他们只能边走边试探仍然重要的事。",
+    "tradeoff": "先看前作更有情绪积累，节奏很自然。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Before%20Sunset%202004&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "about-time",
+    "title": "时空恋旅人",
+    "originalTitle": "About Time",
+    "year": 2013,
+    "director": "Richard Curtis",
+    "runtime": 123,
+    "genres": [
+      "爱情",
+      "奇幻"
+    ],
+    "tags": [
+      "romance",
+      "fantasy",
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "温暖",
+      "感动"
+    ],
+    "hook": "拥有回到过去能力的年轻人，逐渐发现最值得珍惜的反而是普通日常。",
+    "tradeoff": "后段有家庭与失去的情绪。",
+    "sourceUrl": "https://www.imdb.com/find/?q=About%20Time%202013&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "la-la-land",
+    "title": "爱乐之城",
+    "originalTitle": "La La Land",
+    "year": 2016,
+    "director": "Damien Chazelle",
+    "runtime": 128,
+    "genres": [
+      "爱情",
+      "音乐"
+    ],
+    "tags": [
+      "romance",
+      "music",
+      "drama"
+    ],
+    "mood": [
+      "浪漫",
+      "感动"
+    ],
+    "hook": "两位追求舞台与银幕的人在洛杉矶相遇，爱情与梦想并不总同步。",
+    "tradeoff": "有较多歌舞，也有苦甜并存的情绪。",
+    "sourceUrl": "https://www.imdb.com/find/?q=La%20La%20Land%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "eternal-sunshine",
+    "title": "暖暖内含光",
+    "originalTitle": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "director": "Michel Gondry",
+    "runtime": 108,
+    "genres": [
+      "爱情",
+      "科幻"
+    ],
+    "tags": [
+      "romance",
+      "scifi",
+      "drama"
+    ],
+    "mood": [
+      "思考",
+      "感动"
+    ],
+    "hook": "试着删除一段感情的人，在记忆消退时重新走过它的细节。",
+    "tradeoff": "结构跳跃，情绪较忧伤。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Eternal%20Sunshine%20of%20the%20Spotless%20Mind%202004&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "roman-holiday",
+    "title": "罗马假日",
+    "originalTitle": "Roman Holiday",
+    "year": 1953,
+    "director": "William Wyler",
+    "runtime": 118,
+    "genres": [
+      "爱情",
+      "喜剧"
+    ],
+    "tags": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "mood": [
+      "浪漫",
+      "放松"
+    ],
+    "hook": "短暂逃开责任的公主，在罗马经历了一天普通而难忘的生活。",
+    "tradeoff": "黑白老片，节奏从容。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Roman%20Holiday%201953&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "in-mood-love",
+    "title": "花样年华",
+    "originalTitle": "In the Mood for Love",
+    "year": 2000,
+    "director": "王家卫",
+    "runtime": 98,
+    "genres": [
+      "剧情",
+      "爱情"
+    ],
+    "tags": [
+      "romance",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "感动"
+    ],
+    "hook": "两位邻居在克制的往来里，逐渐察觉一段无法轻易说清的感情。",
+    "tradeoff": "对白少、留白多，情绪主要靠画面和音乐。",
+    "sourceUrl": "https://www.imdb.com/find/?q=In%20the%20Mood%20for%20Love%202000&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "chungking-express",
+    "title": "重庆森林",
+    "originalTitle": "Chungking Express",
+    "year": 1994,
+    "director": "王家卫",
+    "runtime": 102,
+    "genres": [
+      "剧情",
+      "爱情"
+    ],
+    "tags": [
+      "romance",
+      "drama",
+      "comedy"
+    ],
+    "mood": [
+      "放松",
+      "沉浸"
+    ],
+    "hook": "城市里两段错身而过的故事，用小习惯与偶然写孤独和期待。",
+    "tradeoff": "叙事松散，风格比情节更突出。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Chungking%20Express%201994&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "eat-drink-man-woman",
+    "title": "饮食男女",
+    "originalTitle": "Eat Drink Man Woman",
+    "year": 1994,
+    "director": "李安",
+    "runtime": 124,
+    "genres": [
+      "剧情",
+      "家庭"
+    ],
+    "tags": [
+      "family",
+      "drama",
+      "comedy"
+    ],
+    "mood": [
+      "温暖",
+      "思考"
+    ],
+    "hook": "一家人每周围坐餐桌，却总有难以直接说出口的生活变化。",
+    "tradeoff": "重点在家庭关系，节奏平和。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Eat%20Drink%20Man%20Woman%201994&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "yi-yi",
+    "title": "一一",
+    "originalTitle": "Yi Yi",
+    "year": 2000,
+    "director": "杨德昌",
+    "runtime": 173,
+    "genres": [
+      "剧情",
+      "家庭"
+    ],
+    "tags": [
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "同一个家庭的不同成员，分别面对自己还没学会理解的人生阶段。",
+    "tradeoff": "近三小时，生活流与留白很多。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Yi%20Yi%202000&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "still-walking",
+    "title": "步履不停",
+    "originalTitle": "Still Walking",
+    "year": 2008,
+    "director": "是枝裕和",
+    "runtime": 115,
+    "genres": [
+      "剧情",
+      "家庭"
+    ],
+    "tags": [
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "一次家庭聚会里，饭菜、闲话与旧伤都悄悄显出分量。",
+    "tradeoff": "没有强情节，情绪克制且略带苦涩。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Still%20Walking%202008&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "shoplifters",
+    "title": "小偷家族",
+    "originalTitle": "Shoplifters",
+    "year": 2018,
+    "director": "是枝裕和",
+    "runtime": 121,
+    "genres": [
+      "剧情",
+      "家庭"
+    ],
+    "tags": [
+      "family",
+      "drama",
+      "crime"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "一群共同生活的人依靠彼此维持日常，也让家庭的定义变得复杂。",
+    "tradeoff": "贫困与伤害的内容较重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Shoplifters%202018&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "departures",
+    "title": "入殓师",
+    "originalTitle": "Departures",
+    "year": 2008,
+    "director": "泷田洋二郎",
+    "runtime": 130,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "drama",
+      "family",
+      "music"
+    ],
+    "mood": [
+      "感动",
+      "思考"
+    ],
+    "hook": "失去原来职业的男人转行送别逝者，逐渐学会面对生命中的离别。",
+    "tradeoff": "以死亡与告别为主题。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Departures%202008&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "perfect-days",
+    "title": "完美的日子",
+    "originalTitle": "Perfect Days",
+    "year": 2023,
+    "director": "Wim Wenders",
+    "runtime": 124,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "drama",
+      "music"
+    ],
+    "mood": [
+      "放松",
+      "沉浸"
+    ],
+    "hook": "一个人的工作、音乐、阅读和树影，组成看似简单却有层次的日常。",
+    "tradeoff": "极其安静，几乎没有传统意义上的大冲突。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Perfect%20Days%202023&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "spirited-away",
+    "title": "千与千寻",
+    "originalTitle": "Spirited Away",
+    "year": 2001,
+    "director": "宫崎骏",
+    "runtime": 125,
+    "genres": [
+      "动画",
+      "奇幻"
+    ],
+    "tags": [
+      "animation",
+      "fantasy",
+      "adventure",
+      "family"
+    ],
+    "mood": [
+      "沉浸",
+      "温暖"
+    ],
+    "hook": "误入异世界的女孩，一边学着工作与应变，一边找回回家的路。",
+    "tradeoff": "少数角色与场景带有怪诞感。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Spirited%20Away%202001&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "princess-mononoke",
+    "title": "幽灵公主",
+    "originalTitle": "Princess Mononoke",
+    "year": 1997,
+    "director": "宫崎骏",
+    "runtime": 134,
+    "genres": [
+      "动画",
+      "奇幻"
+    ],
+    "tags": [
+      "animation",
+      "fantasy",
+      "nature",
+      "war"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "森林与人类聚落的冲突里，各方都有自己的生存理由。",
+    "tradeoff": "暴力与战争主题较重，未必适合轻松夜晚。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Princess%20Mononoke%201997&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "totoro",
+    "title": "龙猫",
+    "originalTitle": "My Neighbor Totoro",
+    "year": 1988,
+    "director": "宫崎骏",
+    "runtime": 86,
+    "genres": [
+      "动画",
+      "家庭"
+    ],
+    "tags": [
+      "animation",
+      "family",
+      "nature",
+      "fantasy"
+    ],
+    "mood": [
+      "温暖",
+      "放松"
+    ],
+    "hook": "搬到乡间的姐妹，在自然与想象之间发现属于童年的秘密伙伴。",
+    "tradeoff": "情节很轻，主要享受氛围。",
+    "sourceUrl": "https://www.imdb.com/find/?q=My%20Neighbor%20Totoro%201988&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "kikis-delivery",
+    "title": "魔女宅急便",
+    "originalTitle": "Kiki's Delivery Service",
+    "year": 1989,
+    "director": "宫崎骏",
+    "runtime": 103,
+    "genres": [
+      "动画",
+      "奇幻"
+    ],
+    "tags": [
+      "animation",
+      "fantasy",
+      "family"
+    ],
+    "mood": [
+      "温暖",
+      "放松"
+    ],
+    "hook": "年轻魔女在陌生城市谋生，逐渐学会独立与重新信任自己的能力。",
+    "tradeoff": "日常成长占主轴，冲突并不强烈。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Kiki%27s%20Delivery%20Service%201989&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "porco-rosso",
+    "title": "红猪",
+    "originalTitle": "Porco Rosso",
+    "year": 1992,
+    "director": "宫崎骏",
+    "runtime": 94,
+    "genres": [
+      "动画",
+      "冒险"
+    ],
+    "tags": [
+      "animation",
+      "adventure",
+      "history",
+      "romance"
+    ],
+    "mood": [
+      "沉浸",
+      "放松"
+    ],
+    "hook": "一位变成猪模样的飞行员，在海岛、天空与旧日记忆之间生活。",
+    "tradeoff": "战争后的失落感藏在轻巧冒险里。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Porco%20Rosso%201992&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "your-name",
+    "title": "你的名字。",
+    "originalTitle": "Your Name.",
+    "year": 2016,
+    "director": "新海诚",
+    "runtime": 106,
+    "genres": [
+      "动画",
+      "爱情"
+    ],
+    "tags": [
+      "animation",
+      "romance",
+      "fantasy",
+      "mystery"
+    ],
+    "mood": [
+      "浪漫",
+      "感动"
+    ],
+    "hook": "两个从未见面的人，透过奇异的日常连接尝试找到彼此。",
+    "tradeoff": "需要接受奇幻设定与较强的情绪推动。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Your%20Name.%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "wall-e",
+    "title": "机器人总动员",
+    "originalTitle": "WALL-E",
+    "year": 2008,
+    "director": "Andrew Stanton",
+    "runtime": 98,
+    "genres": [
+      "动画",
+      "科幻"
+    ],
+    "tags": [
+      "animation",
+      "scifi",
+      "romance",
+      "family"
+    ],
+    "mood": [
+      "温暖",
+      "思考"
+    ],
+    "hook": "孤独清理地球的机器人，因一次相遇开始追随新的生活可能。",
+    "tradeoff": "前段对白极少，以动作和视觉讲故事。",
+    "sourceUrl": "https://www.imdb.com/find/?q=WALL-E%202008&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "ratatouille",
+    "title": "美食总动员",
+    "originalTitle": "Ratatouille",
+    "year": 2007,
+    "director": "Brad Bird",
+    "runtime": 111,
+    "genres": [
+      "动画",
+      "喜剧"
+    ],
+    "tags": [
+      "animation",
+      "comedy",
+      "family"
+    ],
+    "mood": [
+      "温暖",
+      "振奋"
+    ],
+    "hook": "热爱烹饪的小老鼠进入巴黎厨房，试着让作品跨过身份带来的偏见。",
+    "tradeoff": "是温暖的成长童话。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Ratatouille%202007&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "coco",
+    "title": "寻梦环游记",
+    "originalTitle": "Coco",
+    "year": 2017,
+    "director": "Lee Unkrich",
+    "runtime": 105,
+    "genres": [
+      "动画",
+      "音乐"
+    ],
+    "tags": [
+      "animation",
+      "music",
+      "family",
+      "fantasy"
+    ],
+    "mood": [
+      "温暖",
+      "感动"
+    ],
+    "hook": "热爱音乐的男孩进入亡灵世界，重新认识家族一直没有说完的故事。",
+    "tradeoff": "后段情绪强，涉及家人离世。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Coco%202017&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "soul",
+    "title": "心灵奇旅",
+    "originalTitle": "Soul",
+    "year": 2020,
+    "director": "Pete Docter",
+    "runtime": 100,
+    "genres": [
+      "动画",
+      "奇幻"
+    ],
+    "tags": [
+      "animation",
+      "music",
+      "fantasy",
+      "drama"
+    ],
+    "mood": [
+      "思考",
+      "温暖"
+    ],
+    "hook": "追求音乐梦想的人，在一场意外后重新衡量生命里那些不起眼的时刻。",
+    "tradeoff": "哲思比冒险更突出。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Soul%202020&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "spider-verse",
+    "title": "蜘蛛侠：平行宇宙",
+    "originalTitle": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "director": "Bob Persichetti / Peter Ramsey / Rodney Rothman",
+    "runtime": 117,
+    "genres": [
+      "动画",
+      "动作"
+    ],
+    "tags": [
+      "animation",
+      "scifi",
+      "adventure"
+    ],
+    "mood": [
+      "刺激",
+      "振奋"
+    ],
+    "hook": "新任蜘蛛侠遇到来自不同世界的同伴，学习用自己的方式承担责任。",
+    "tradeoff": "画面闪动和视觉信息较密集。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Spider-Man%3A%20Into%20the%20Spider-Verse%202018&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "fantastic-fox",
+    "title": "了不起的狐狸爸爸",
+    "originalTitle": "Fantastic Mr. Fox",
+    "year": 2009,
+    "director": "Wes Anderson",
+    "runtime": 87,
+    "genres": [
+      "动画",
+      "喜剧"
+    ],
+    "tags": [
+      "animation",
+      "comedy",
+      "heist",
+      "family"
+    ],
+    "mood": [
+      "轻松",
+      "专注"
+    ],
+    "hook": "不肯彻底安定下来的狐狸，让全家卷进一场与农场主的较量。",
+    "tradeoff": "定格动画与冷幽默很鲜明。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Fantastic%20Mr.%20Fox%202009&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "paddington-two",
+    "title": "帕丁顿熊2",
+    "originalTitle": "Paddington 2",
+    "year": 2017,
+    "director": "Paul King",
+    "runtime": 103,
+    "genres": [
+      "喜剧",
+      "家庭"
+    ],
+    "tags": [
+      "comedy",
+      "family",
+      "adventure"
+    ],
+    "mood": [
+      "温暖",
+      "轻松"
+    ],
+    "hook": "小熊想为亲人准备一份礼物，却意外卷入失窃案与社区冒险。",
+    "tradeoff": "善意与童话感很强，适合轻松观看。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Paddington%202%202017&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "kung-fu-hustle",
+    "title": "功夫",
+    "originalTitle": "Kung Fu Hustle",
+    "year": 2004,
+    "director": "周星驰",
+    "runtime": 99,
+    "genres": [
+      "喜剧",
+      "动作"
+    ],
+    "tags": [
+      "comedy",
+      "fantasy",
+      "adventure"
+    ],
+    "mood": [
+      "爽快",
+      "轻松"
+    ],
+    "hook": "一个想成为恶人的小人物，误入藏着高手的城寨。",
+    "tradeoff": "夸张暴力、漫画感和粤语喜剧风格并存。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Kung%20Fu%20Hustle%202004&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "shaolin-soccer",
+    "title": "少林足球",
+    "originalTitle": "Shaolin Soccer",
+    "year": 2001,
+    "director": "周星驰",
+    "runtime": 113,
+    "genres": [
+      "喜剧",
+      "运动"
+    ],
+    "tags": [
+      "comedy",
+      "sport",
+      "fantasy"
+    ],
+    "mood": [
+      "轻松",
+      "振奋"
+    ],
+    "hook": "一群潦倒的师兄弟，把功夫搬上足球场寻找新的机会。",
+    "tradeoff": "无厘头与夸张特效是核心风格。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Shaolin%20Soccer%202001&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "three-idiots",
+    "title": "三傻大闹宝莱坞",
+    "originalTitle": "3 Idiots",
+    "year": 2009,
+    "director": "Rajkumar Hirani",
+    "runtime": 170,
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "tags": [
+      "comedy",
+      "drama",
+      "family"
+    ],
+    "mood": [
+      "温暖",
+      "振奋"
+    ],
+    "hook": "几位同学在压力与友情中，慢慢重新理解学习和成功意味着什么。",
+    "tradeoff": "片长较长，含歌舞及自伤相关情节。",
+    "sourceUrl": "https://www.imdb.com/find/?q=3%20Idiots%202009&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "dangal",
+    "title": "摔跤吧！爸爸",
+    "originalTitle": "Dangal",
+    "year": 2016,
+    "director": "Nitesh Tiwari",
+    "runtime": 161,
+    "genres": [
+      "剧情",
+      "运动"
+    ],
+    "tags": [
+      "sport",
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "振奋",
+      "思考"
+    ],
+    "hook": "父亲训练女儿进入摔跤世界，家庭期待与她们自己的意志逐渐分化。",
+    "tradeoff": "训练与家庭控制的冲突占很大篇幅。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Dangal%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "parasite",
+    "title": "寄生虫",
+    "originalTitle": "Parasite",
+    "year": 2019,
+    "director": "奉俊昊",
+    "runtime": 132,
+    "genres": [
+      "剧情",
+      "惊悚"
+    ],
+    "tags": [
+      "thriller",
+      "drama",
+      "crime",
+      "comedy"
+    ],
+    "mood": [
+      "紧张",
+      "思考"
+    ],
+    "hook": "两个生活条件悬殊的家庭，因为一份工作开始产生越来越复杂的联系。",
+    "tradeoff": "类型与情绪变化大，后段有暴力。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Parasite%202019&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "memories-murder",
+    "title": "杀人回忆",
+    "originalTitle": "Memories of Murder",
+    "year": 2003,
+    "director": "奉俊昊",
+    "runtime": 132,
+    "genres": [
+      "犯罪",
+      "悬疑"
+    ],
+    "tags": [
+      "crime",
+      "mystery",
+      "drama",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "沉重"
+    ],
+    "hook": "地方警察在连续案件前不断试错，查案方式与时代环境都成为障碍。",
+    "tradeoff": "题材沉重，含暴力和性犯罪相关内容。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Memories%20of%20Murder%202003&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "decision-to-leave",
+    "title": "分手的决心",
+    "originalTitle": "Decision to Leave",
+    "year": 2022,
+    "director": "朴赞郁",
+    "runtime": 139,
+    "genres": [
+      "剧情",
+      "悬疑"
+    ],
+    "tags": [
+      "mystery",
+      "romance",
+      "crime",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "专注"
+    ],
+    "hook": "刑警调查一起死亡事件时，逐渐无法把怀疑与吸引分开。",
+    "tradeoff": "细节与剪辑密集，感情表达非常含蓄。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Decision%20to%20Leave%202022&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "train-to-busan",
+    "title": "釜山行",
+    "originalTitle": "Train to Busan",
+    "year": 2016,
+    "director": "延尚昊",
+    "runtime": 118,
+    "genres": [
+      "惊悚",
+      "动作"
+    ],
+    "tags": [
+      "thriller",
+      "adventure",
+      "family"
+    ],
+    "mood": [
+      "刺激",
+      "紧张"
+    ],
+    "hook": "突发灾难把旅客困在列车里，求生方式让人与人的差别迅速显现。",
+    "tradeoff": "含大量丧尸、惊吓与牺牲场面。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Train%20to%20Busan%202016&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "separation",
+    "title": "一次别离",
+    "originalTitle": "A Separation",
+    "year": 2011,
+    "director": "Asghar Farhadi",
+    "runtime": 123,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "drama",
+      "family",
+      "mystery"
+    ],
+    "mood": [
+      "思考",
+      "专注"
+    ],
+    "hook": "一场家庭分歧牵出更多人的困境，每个人的选择都有难以回避的理由。",
+    "tradeoff": "情绪压抑，以对话与道德两难为主。",
+    "sourceUrl": "https://www.imdb.com/find/?q=A%20Separation%202011&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "cinema-paradiso",
+    "title": "天堂电影院",
+    "originalTitle": "Cinema Paradiso",
+    "year": 1988,
+    "director": "Giuseppe Tornatore",
+    "runtime": 124,
+    "genres": [
+      "剧情"
+    ],
+    "tags": [
+      "drama",
+      "family",
+      "romance"
+    ],
+    "mood": [
+      "感动",
+      "沉浸"
+    ],
+    "hook": "一个小镇男孩通过电影院认识世界，也在离开后重新理解往事。",
+    "tradeoff": "版本差异很大，此处时长对应常见短版。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Cinema%20Paradiso%201988&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "life-is-beautiful",
+    "title": "美丽人生",
+    "originalTitle": "Life Is Beautiful",
+    "year": 1997,
+    "director": "Roberto Benigni",
+    "runtime": 116,
+    "genres": [
+      "剧情",
+      "战争"
+    ],
+    "tags": [
+      "war",
+      "family",
+      "drama",
+      "comedy"
+    ],
+    "mood": [
+      "感动",
+      "思考"
+    ],
+    "hook": "一位父亲试着用想象力，为孩子保留残酷时代里的一小块安全感。",
+    "tradeoff": "战争与集中营题材，后半段沉重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Life%20Is%20Beautiful%201997&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "amelie",
+    "title": "天使爱美丽",
+    "originalTitle": "Amélie",
+    "year": 2001,
+    "director": "Jean-Pierre Jeunet",
+    "runtime": 122,
+    "genres": [
+      "爱情",
+      "喜剧"
+    ],
+    "tags": [
+      "romance",
+      "comedy",
+      "fantasy"
+    ],
+    "mood": [
+      "温暖",
+      "放松"
+    ],
+    "hook": "喜欢观察他人的女孩，开始用小小的行动改变周围人的生活。",
+    "tradeoff": "风格俏皮且理想化，情节较松散。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Am%C3%A9lie%202001&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-fall",
+    "title": "坠入",
+    "originalTitle": "The Fall",
+    "year": 2006,
+    "director": "Tarsem Singh",
+    "runtime": 117,
+    "genres": [
+      "奇幻",
+      "冒险"
+    ],
+    "tags": [
+      "fantasy",
+      "adventure",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "感动"
+    ],
+    "hook": "病房里的讲述把孩子带进绚丽的冒险，也泄露了讲故事者的伤口。",
+    "tradeoff": "现实线含较暗情绪，叙事带寓言感。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Fall%202006&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "intothewild",
+    "title": "荒野生存",
+    "originalTitle": "Into the Wild",
+    "year": 2007,
+    "director": "Sean Penn",
+    "runtime": 148,
+    "genres": [
+      "冒险",
+      "传记"
+    ],
+    "tags": [
+      "nature",
+      "adventure",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "年轻人离开原来的生活一路流浪，试着寻找自由与人与人之间的距离。",
+    "tradeoff": "结局与孤独感较重，不是纯粹旅行风光片。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Into%20the%20Wild%202007&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "wild",
+    "title": "涉足荒野",
+    "originalTitle": "Wild",
+    "year": 2014,
+    "director": "Jean-Marc Vallée",
+    "runtime": 115,
+    "genres": [
+      "剧情",
+      "传记"
+    ],
+    "tags": [
+      "nature",
+      "adventure",
+      "drama"
+    ],
+    "mood": [
+      "思考",
+      "沉浸"
+    ],
+    "hook": "一位女人背起行囊走上长途步道，也逐渐面对自己想逃开的经历。",
+    "tradeoff": "回忆中涉及创伤与成人内容。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Wild%202014&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "free-solo",
+    "title": "徒手攀岩",
+    "originalTitle": "Free Solo",
+    "year": 2018,
+    "director": "Elizabeth Chai Vasarhelyi / Jimmy Chin",
+    "runtime": 100,
+    "genres": [
+      "纪录片"
+    ],
+    "tags": [
+      "nature",
+      "adventure",
+      "sport"
+    ],
+    "mood": [
+      "紧张",
+      "沉浸"
+    ],
+    "hook": "镜头跟随攀岩者准备一场极端挑战，也记录身边人怎样承受风险。",
+    "tradeoff": "高空画面压力很强，不是轻松风景片。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Free%20Solo%202018&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "march-penguins",
+    "title": "帝企鹅日记",
+    "originalTitle": "March of the Penguins",
+    "year": 2005,
+    "director": "Luc Jacquet",
+    "runtime": 80,
+    "genres": [
+      "纪录片"
+    ],
+    "tags": [
+      "nature",
+      "family",
+      "adventure"
+    ],
+    "mood": [
+      "沉浸",
+      "放松"
+    ],
+    "hook": "帝企鹅在严酷环境中迁徙、求偶与养育，把生命的坚持变成可见的过程。",
+    "tradeoff": "包含自然界的死亡与捕食。",
+    "sourceUrl": "https://www.imdb.com/find/?q=March%20of%20the%20Penguins%202005&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "my-octopus-teacher",
+    "title": "我的章鱼老师",
+    "originalTitle": "My Octopus Teacher",
+    "year": 2020,
+    "director": "Pippa Ehrlich / James Reed",
+    "runtime": 85,
+    "genres": [
+      "纪录片"
+    ],
+    "tags": [
+      "nature",
+      "drama"
+    ],
+    "mood": [
+      "放松",
+      "思考"
+    ],
+    "hook": "潜水者日复一日观察一只章鱼，从海底日常中重新建立与世界的联系。",
+    "tradeoff": "叙述较抒情，包含生物死亡。",
+    "sourceUrl": "https://www.imdb.com/find/?q=My%20Octopus%20Teacher%202020&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "barry-lyndon",
+    "title": "巴里·林登",
+    "originalTitle": "Barry Lyndon",
+    "year": 1975,
+    "director": "Stanley Kubrick",
+    "runtime": 185,
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "tags": [
+      "history",
+      "politics",
+      "war",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "一名野心勃勃的年轻人跨过阶层，也不断被时代与自己的欲望牵动。",
+    "tradeoff": "节奏极慢且片长长，重画面和讽刺距离。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Barry%20Lyndon%201975&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "kingdom-heaven",
+    "title": "天国王朝",
+    "originalTitle": "Kingdom of Heaven",
+    "year": 2005,
+    "director": "Ridley Scott",
+    "runtime": 144,
+    "genres": [
+      "历史",
+      "战争"
+    ],
+    "tags": [
+      "history",
+      "politics",
+      "war",
+      "drama"
+    ],
+    "mood": [
+      "沉浸",
+      "思考"
+    ],
+    "hook": "一名普通铁匠进入十字军时代的耶路撒冷，面对信仰与统治的冲突。",
+    "tradeoff": "院线版与导演剪辑版差异很大，后者约194分钟。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Kingdom%20of%20Heaven%202005&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "das-boot",
+    "title": "从海底出击",
+    "originalTitle": "Das Boot",
+    "year": 1981,
+    "director": "Wolfgang Petersen",
+    "runtime": 149,
+    "genres": [
+      "战争",
+      "剧情"
+    ],
+    "tags": [
+      "war",
+      "history",
+      "thriller",
+      "drama"
+    ],
+    "mood": [
+      "紧张",
+      "沉浸"
+    ],
+    "hook": "潜艇船员在狭窄空间中等待、下潜与修补，战争变成持续的心理压力。",
+    "tradeoff": "压抑感很强，剪辑版本众多、时长差异大。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Das%20Boot%201981&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "1917",
+    "title": "1917",
+    "originalTitle": "1917",
+    "year": 2019,
+    "director": "Sam Mendes",
+    "runtime": 119,
+    "genres": [
+      "战争",
+      "剧情"
+    ],
+    "tags": [
+      "war",
+      "history",
+      "thriller"
+    ],
+    "mood": [
+      "紧张",
+      "沉浸"
+    ],
+    "hook": "两名士兵必须穿越战场传递消息，时间与地形不断压缩他们的选择。",
+    "tradeoff": "战争伤亡与长镜头式紧迫感持续存在。",
+    "sourceUrl": "https://www.imdb.com/find/?q=1917%202019&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "dunkirk",
+    "title": "敦刻尔克",
+    "originalTitle": "Dunkirk",
+    "year": 2017,
+    "director": "Christopher Nolan",
+    "runtime": 106,
+    "genres": [
+      "战争",
+      "剧情"
+    ],
+    "tags": [
+      "war",
+      "history",
+      "thriller"
+    ],
+    "mood": [
+      "紧张",
+      "沉浸"
+    ],
+    "hook": "海滩、海面与天空的不同时间尺度，共同组成一次艰难撤离。",
+    "tradeoff": "对白少、时间线交错，音效压迫感很强。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Dunkirk%202017&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "farewell-concubine",
+    "title": "霸王别姬",
+    "originalTitle": "Farewell My Concubine",
+    "year": 1993,
+    "director": "陈凯歌",
+    "runtime": 171,
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "tags": [
+      "history",
+      "drama",
+      "romance"
+    ],
+    "mood": [
+      "沉浸",
+      "感动"
+    ],
+    "hook": "两位京剧演员与身边人走过时代变迁，戏台与人生逐渐难以分开。",
+    "tradeoff": "片长长，人物命运与时代冲突都很沉重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=Farewell%20My%20Concubine%201993&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "to-live",
+    "title": "活着",
+    "originalTitle": "To Live",
+    "year": 1994,
+    "director": "张艺谋",
+    "runtime": 132,
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "tags": [
+      "history",
+      "family",
+      "drama"
+    ],
+    "mood": [
+      "思考",
+      "感动"
+    ],
+    "hook": "一个家庭在不断变化的年代里，试着保住最普通的生活。",
+    "tradeoff": "连续的失去与苦难，情绪沉重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=To%20Live%201994&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "a-sun",
+    "title": "阳光普照",
+    "originalTitle": "A Sun",
+    "year": 2019,
+    "director": "钟孟宏",
+    "runtime": 156,
+    "genres": [
+      "剧情",
+      "家庭"
+    ],
+    "tags": [
+      "family",
+      "drama",
+      "crime"
+    ],
+    "mood": [
+      "思考",
+      "沉浸"
+    ],
+    "hook": "一场家庭变故，让每个人原本被忽视的压力与期待逐渐显形。",
+    "tradeoff": "含自伤及暴力相关内容，整体情绪较重。",
+    "sourceUrl": "https://www.imdb.com/find/?q=A%20Sun%202019&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-lunchbox",
+    "title": "午餐盒",
+    "originalTitle": "The Lunchbox",
+    "year": 2013,
+    "director": "Ritesh Batra",
+    "runtime": 104,
+    "genres": [
+      "剧情",
+      "爱情"
+    ],
+    "tags": [
+      "romance",
+      "drama"
+    ],
+    "mood": [
+      "温暖",
+      "放松"
+    ],
+    "hook": "送错的一份午餐让两个陌生人开始通信，普通日常因此出现新的可能。",
+    "tradeoff": "节奏很缓，感情发展克制。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Lunchbox%202013&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  },
+  {
+    "id": "the-train",
+    "title": "战斗列车",
+    "originalTitle": "The Train",
+    "year": 1964,
+    "director": "John Frankenheimer",
+    "runtime": 133,
+    "genres": [
+      "战争",
+      "惊悚"
+    ],
+    "tags": [
+      "war",
+      "history",
+      "mindgames",
+      "thriller"
+    ],
+    "mood": [
+      "专注",
+      "紧张"
+    ],
+    "hook": "铁路工人试图阻止一批艺术品被运走，技术和调度变成抵抗工具。",
+    "tradeoff": "黑白战争片，人物牺牲较多。",
+    "sourceUrl": "https://www.imdb.com/find/?q=The%20Train%201964&s=tt",
+    "posterUrl": null,
+    "doubanId": null,
+    "editorialAffinity": 0,
+    "sourceStatus": "catalogue",
+    "runtimeStatus": "reference"
+  }
+]
